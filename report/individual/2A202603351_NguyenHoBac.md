@@ -2,8 +2,8 @@
 
 > Sao chép file này thành `report/individual/<MSSV>_<HoTen>.md` (không dấu), ví dụ `2A20260000_NguyenVanAn.md`.
 
-- Mã học viên dùng với `--student`: `<ID>`
-- `seed_tag` trong `frames_A.txt`: `<...>`
+- Mã học viên dùng với `--student`: `<2A202603351>`
+- `seed_tag` trong `frames_A.txt`: `<82ac3100fd>`
 
 ## 1. Dự đoán trước sweep (bước 5b)
 
