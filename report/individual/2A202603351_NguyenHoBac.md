@@ -9,7 +9,7 @@
 
 Ghi **trước** khi chạy `scripts/pp_sweep.py`, rồi commit và push ngay (lịch sử commit là bằng chứng thời điểm viết). Không sửa phần này sau khi có kết quả.
 
-- Tham số tôi nghĩ giảm công sửa nhiều nhất: score_thr tôi nghĩ sẽ giúp giảm công sửa nhiều nhất
+- Tham số tôi nghĩ giảm công sửa nhiều nhất: score_thr tôi nghĩ sẽ giúp giảm công sửa nhiều nhất khi có nhiều box tôi xóa có confidence score rất thấp, có nhiều box bị đặt sai vị trí
 - Vì sao (nhìn ảnh BEV tập A: box thừa nhiều hay box sót nhiều?): box thừa nhiều 
 
 ## 2. Tập A: sửa tay và tune
